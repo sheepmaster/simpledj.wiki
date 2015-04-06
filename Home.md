@@ -7,4 +7,4 @@ Other features include:
   * Integrates with your iTunes library, giving you access to all your music and playlists
   * Keeps track of all songs played so far, so you can export your DJ set to a playlist
 
-![http://simpledj.googlecode.com/files/Screenshot.png](http://simpledj.googlecode.com/files/Screenshot.png)
+![http://i.imgur.com/NtNolJ3.png](http://i.imgur.com/NtNolJ3.png)
